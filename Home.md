@@ -1,3 +1,3 @@
 Welcome to the fuzzytools wiki!
 
-Please come back for information about Fuzzy Tools in the future
+Please come back in the future for information...
