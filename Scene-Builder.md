@@ -17,9 +17,3 @@ Adds a sun light
 Adds a backlight
 ## Optimize Eevee
 Enabled and optimizes different settings
-# Sky
-About
-# HDRI
-About
-# Floor Shadow
-About
