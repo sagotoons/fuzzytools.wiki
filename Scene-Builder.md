@@ -1,11 +1,13 @@
 About
 
 # Build All - POP!
-About
+Executes all operators under Build in Parts at once. 
+Builds a camera, floor, light, sunlight and backlight. Creates a new World shader.
+Enables and optimizes different EEVEE settings.
 
 # Build in Parts
 ## Camera
-Builds a camera, replaced default camera.
+Builds a camera, replaces default camera.
 ## Floor
 Adds a floor without shadow.
 ## Sky
@@ -14,5 +16,5 @@ Adds a world shader
 Adds a sun light
 ## Backlight
 Adds a backlight
-## Optimize Eevee
-Enabled and optimizes different settings
+## Optimize EEVEE
+Enables and optimizes different settings
