@@ -1,3 +1,0 @@
-Welcome to the fuzzytools wiki!
-
-Please come back in the future for information...
