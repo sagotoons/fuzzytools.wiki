@@ -20,7 +20,7 @@ Optimizes the following:
 * Passepartout Alpha
 
 ### Collection 'Cameras'
-New cameras are automatically placed in the Outliner Collection 'Cameras', which will be created if it doesn't exist yet.
+Newly built cameras are automatically placed in the Outliner Collection 'Cameras', which will be created if it doesn't exist yet.
 
 ![image](https://github.com/sagotoons/fuzzytools/assets/151992752/116caba8-cc7e-419d-9179-f34b4672918c)
 
