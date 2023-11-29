@@ -27,6 +27,8 @@ Newly built cameras are automatically placed in the Outliner Collection 'Cameras
 ## FLOOR
 Adds a floor without shadow ('Fuzzy floor') to the scene.
 
+_NOTE: Fuzzy Floor is currently optimized for EEVEE._
+
 
 ## SKY
 Adds a world shader 'Fuzzy World' to the scene.
@@ -39,3 +41,19 @@ Adds an optimized backlight to the scene.
 
 ## OPTIMIZE EEVEE
 Enables and optimizes different settings.
+
+Enables and optimizes the following:
+
+* Render Engine EEVEE
+* Render and Viewport Sampling
+* Ambient Occlusion
+  * Distance
+* Bloom
+  * Threshold
+  * Radius
+* Shadows Cube and Cascade Size
+* Soft Shadows
+* Depth of Field Jitter Camera
+* Render Hair Type
+* Color Management 'Filmic'
+* Exposure and Gamma
