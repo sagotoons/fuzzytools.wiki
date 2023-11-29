@@ -7,21 +7,24 @@ Replaces existing floor, sun light, backlight and active world, if available. De
 
 # Build in Parts
 ## Camera
-Builds a camera, replaces default camera.
+Adds an optimized camera to the scene and replaces the default camera.
 
 Created cameras will automatically be placed in the Collection 'Cameras' in the Outliner. The collection will be created if it doesn't exist yet.
 
 ![image](https://github.com/sagotoons/fuzzytools/assets/151992752/116caba8-cc7e-419d-9179-f34b4672918c)
 
 ## Floor
-Adds a floor without shadow.
+Adds a floor without shadow ('Fuzzy floor') to the scene.
 
 
 ## Sky
-Adds a world shader
+Adds a world shader 'Fuzzy World' to the scene.
+
 ## Sun
-Adds a sun light
+Adds an optimized sun light to the scene.
+
 ## Backlight
-Adds a backlight
+Adds an optimized backlight to the scene.
+
 ## Optimize EEVEE
-Enables and optimizes different settings
+Enables and optimizes different settings.
