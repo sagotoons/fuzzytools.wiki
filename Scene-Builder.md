@@ -1,40 +1,41 @@
 About
 
 # Build All - POP!
-Executes all operators under Build in Parts at once.  
+Executes all operators under 'Build in Parts' at once.  
 Builds a camera, floor, light, sunlight and backlight. Creates a new World shader. Enables and optimizes different EEVEE settings.  
 Replaces existing floor, sun light, backlight and active world, if available. Deletes Blender's default cube, camera and light.
 ***
 # Build in Parts
-## Camera
-Adds an optimized camera to the scene and replaces the default camera.
+## CAMERA
+Adds an optimized camera to the scene and replaces the default camera. Multiple cameras can be added at any time.
 
 Optimizes the following:
-* Name 'CAM.01', 'CAM.02', etc
-* Show name in Viewport
+
+* Location and Rotation
+* Naming 'CAM.01', 'CAM.02', etc
+* Show Name in Viewport
 * Focal Length
+* Focus Distance
 * Clip Start and Clip End
 * Passepartout Alpha
 
 ### Collection 'Cameras'
-Created cameras will automatically be placed in the Collection 'Cameras' in the Outliner.
+New cameras are automatically placed in the Outliner Collection 'Cameras', which will be created if it doesn't exist yet.
 
 ![image](https://github.com/sagotoons/fuzzytools/assets/151992752/116caba8-cc7e-419d-9179-f34b4672918c)
 
-_The collection 'Cameras' will be created if it doesn't exist yet._
-
-## Floor
+## FLOOR
 Adds a floor without shadow ('Fuzzy floor') to the scene.
 
 
-## Sky
+## SKY
 Adds a world shader 'Fuzzy World' to the scene.
 
-## Sun
+## SUN
 Adds an optimized sun light to the scene.
 
-## Backlight
+## BACKLIGHT
 Adds an optimized backlight to the scene.
 
-## Optimize EEVEE
+## OPTIMIZE EEVEE
 Enables and optimizes different settings.
