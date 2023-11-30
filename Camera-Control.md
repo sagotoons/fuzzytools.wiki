@@ -1,4 +1,4 @@
-Quick access to different settings regarding cameras and everything related.
+Gives quick access to different settings regarding cameras and everything related.
 
 ## Scene
 
