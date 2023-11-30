@@ -5,14 +5,13 @@ _Pro tip: place the operator under Quick Favorites (Q) for even faster results._
 
 # Build in Parts
 
-Create the different scene elements separately for more control. Camera + Floor are helpful for animation. The rest are optimizations for lighting and rendering.
+Create the different scene elements separately for more control. Camera and Floor are helpful for animation. The rest are helpful for lighting and rendering.
 
 ## `Camera`
 Adds an optimized camera to the scene and deletes the default camera. Multiple cameras can be added at any time.  
 
-Optimizes the following:
-
-* Location and Rotation
+Has the following optimizations:
+* Location and rotation
 * Naming 'CAM.01', 'CAM.02', etc
 * Show Name in Viewport
 * Focal Length
@@ -24,12 +23,19 @@ Optimizes the following:
 Newly built cameras are automatically placed in the Outliner Collection 'Cameras', which will be created if it doesn't exist yet.
 
 ## `Floor`
-Adds a floor without shadow 'Fuzzy floor' to the scene. Deletes the default cube and replaces any existing Fuzzy floor.
+Adds a plane 'Fuzzy floor' to the scene. Deletes the default cube and replaces any existing 'Fuzzy floor'.
 
-_NOTE: Fuzzy Floor is currently optimized for EEVEE._
+Has the following optimizations:
+* Shadow Only shader (EEVEE)
+* Shadow Catcher with minimal Ray Visibility (Cycles)
+* Disable Selection
+* Normal Edit modifier - 'Normals Direction'
+
+### Normals Direction
+Fuzzy floor has a Normal Edit modifier to adjust the direction of the floor object's normals. As a target, an empty 'floor_normals' (disabled from viewport) is placed in the scene.
 
 ### Collection 'Set'
-Newly built Fuzzy floor and empty object 'floor_normals' are automatically placed in the Outliner Collection 'Set', which will be created if it doesn't exist yet.
+Newly built Fuzzy floor and floor_normals are automatically placed in the Outliner Collection 'Set', which will be created if it doesn't exist yet.
 
 ## `Sky`
 Adds a world shader 'Fuzzy World' to the scene and replaces any existing world shader.
@@ -37,11 +43,24 @@ Adds a world shader 'Fuzzy World' to the scene and replaces any existing world s
 ## `Sun`
 Adds an optimized sunlight to the scene and deletes the default light. Replaces any existing 'Sun'.
 
+Has the following optimizations:
+* Location and rotation
+* Strength
+* Angle
+* Contact Shadows ON
+
 ### Collection 'Set'
 Newly built Sun is automatically placed in the Outliner Collection 'Set', which will be created if it doesn't exist yet.
 
 ## `Backlight`
 Adds an optimized sunlight to function as a backlight to the scene. Replaces any existing 'Backlight'.
+
+Has the following optimizations:
+* Location and rotation
+* Strength
+* Specular set to zero
+* Angle
+* Contact Shadows ON
 
 ### Collection 'Set'
 Newly built Backlight is automatically placed in the Outliner Collection 'Set', which will be created if it doesn't exist yet.
@@ -49,7 +68,7 @@ Newly built Backlight is automatically placed in the Outliner Collection 'Set', 
 ## `Optimize EEVEE`
 Changes different settings in the Render Properties.
 
-Enables and optimizes the following:
+Optimizes the following:
 
 * Render Engine EEVEE
 * Ambient Occlusion ON
