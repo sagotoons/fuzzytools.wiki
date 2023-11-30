@@ -6,7 +6,10 @@ Builds a camera, floor, light, sunlight and backlight. Creates a new World shade
 Replaces existing floor, sun light, backlight and active world, if available. Deletes Blender's default cube, camera and light.
 ***
 # Build in Parts
-## CAMERA
+
+Create the different scene elements separately for more control.
+
+## `Camera`
 Adds an optimized camera to the scene and replaces the default camera. Multiple cameras can be added at any time.
 
 Optimizes the following:
@@ -22,24 +25,30 @@ Optimizes the following:
 ### Collection 'Cameras'
 Newly built cameras are automatically placed in the Outliner Collection 'Cameras', which will be created if it doesn't exist yet.
 
-![image](https://github.com/sagotoons/fuzzytools/assets/151992752/116caba8-cc7e-419d-9179-f34b4672918c)
-
-## FLOOR
+## `Floor`
 Adds a floor without shadow ('Fuzzy floor') to the scene.
 
 _NOTE: Fuzzy Floor is currently optimized for EEVEE._
 
+### Collection 'Set'
+Newly built Fuzzy floor and empty object 'floor_normals' are automatically placed in the Outliner Collection 'Set', which will be created if it doesn't exist yet.
 
-## SKY
+## `Sky`
 Adds a world shader 'Fuzzy World' to the scene.
 
-## SUN
-Adds an optimized sun light to the scene.
+## `Sun`
+Adds an optimized sunlight to the scene.
 
-## BACKLIGHT
-Adds an optimized backlight to the scene.
+### Collection 'Set'
+Newly built Sun is automatically placed in the Outliner Collection 'Set', which will be created if it doesn't exist yet.
 
-## OPTIMIZE EEVEE
+## `Backlight`
+Adds an optimized sunlight to function as a backlight to the scene.
+
+### Collection 'Set'
+Newly built Backlight is automatically placed in the Outliner Collection 'Set', which will be created if it doesn't exist yet.
+
+## `Optimize EEVEE`
 Enables and optimizes different settings.
 
 Enables and optimizes the following:
@@ -51,9 +60,12 @@ Enables and optimizes the following:
 * Bloom
   * Threshold
   * Radius
-* Shadows Cube and Cascade Size
-* Soft Shadows
+* Shadows 
+  * Cube Size
+  * Cascade Size
+  * Soft Shadows
 * Depth of Field Jitter Camera
 * Render Hair Type
 * Color Management 'Filmic'
-* Exposure and Gamma
+  * Exposure
+  * Gamma
