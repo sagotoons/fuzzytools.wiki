@@ -47,7 +47,7 @@ Adds an optimized sunlight to function as a backlight to the scene. Replaces any
 Newly built Backlight is automatically placed in the Outliner Collection 'Set', which will be created if it doesn't exist yet.
 
 ## `Optimize EEVEE`
-Makes different changes in the Render Properties.
+Changes different settings in the Render Properties.
 
 Enables and optimizes the following:
 
