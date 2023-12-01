@@ -32,10 +32,10 @@ Has the following optimizations:
 * Normal Edit modifier - 'Normals Direction'
 
 ### Normals Direction
-Fuzzy floor has a Normal Edit modifier to adjust the direction of the floor object's normals. As a target, an empty 'floor_normals' (disabled from viewport) is placed in the scene.
+Fuzzy floor has a Normal Edit modifier to adjust the normal direction of the floor object. As a target, an empty 'floor_normal' (disabled from viewport) is placed in the scene.
 
 ### Collection 'Set'
-Newly built Fuzzy floor and floor_normals are automatically placed in the Outliner Collection 'Set', which will be created if it doesn't exist yet.
+Newly built Fuzzy floor and floor_normal are automatically placed in the Outliner Collection 'Set', which will be created if it doesn't exist yet.
 
 ## `Sky`
 Adds a world shader 'Fuzzy World' to the scene and replaces any existing world shader.
