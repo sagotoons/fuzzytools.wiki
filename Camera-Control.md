@@ -3,8 +3,8 @@ Gives quick access to different settings regarding cameras and everything relate
 ## Scene
 
 Quick access to:
-* Build Camera operator
-* Active Camera 
+* Build Camera Operator
+* Active Camera Browser
 * Lock Camera to View
 * Motion Blur
   * Shutter
