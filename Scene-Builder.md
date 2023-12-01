@@ -18,6 +18,8 @@ Has the following optimizations:
 * Focus Distance
 * Clip Start and Clip End
 * Passepartout Alpha
+Viewport
+* Hide Relationship Lines
 
 ### Collection 'Cameras'
 Newly built cameras are automatically placed in the Outliner Collection 'Cameras', which will be created if it doesn't exist yet.
@@ -29,9 +31,11 @@ Has the following optimizations:
 * Shadow Only shader (EEVEE)
 * Shadow Catcher with minimal Ray Visibility (Cycles)
 * Disable Selection
-* Normal Edit modifier - 'Normals Direction'
+* Normal Edit modifier - 'Normal Direction'
+Viewport
+* Backface Culling ON
 
-### Normals Direction
+### Normal Direction
 Fuzzy floor has a Normal Edit modifier to adjust the normal direction of the floor object. As a target, an empty 'floor_normal' (disabled from viewport) is placed in the scene.
 
 ### Collection 'Set'
