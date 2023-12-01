@@ -17,7 +17,7 @@ Has the following optimizations:
 * Focal Length
 * Focus Distance
 * Clip Start and Clip End
-* Passepartout Alpha
+* Passepartout Alpha  
 Viewport
 * Hide Relationship Lines
 
@@ -31,7 +31,7 @@ Has the following optimizations:
 * Shadow Only shader (EEVEE)
 * Shadow Catcher with minimal Ray Visibility (Cycles)
 * Disable Selection
-* Normal Edit modifier - 'Normal Direction'
+* Normal Edit modifier - 'Normal Direction'  
 Viewport
 * Backface Culling ON
 
