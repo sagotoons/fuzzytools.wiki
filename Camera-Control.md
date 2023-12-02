@@ -3,12 +3,13 @@ Gives quick access to different settings regarding cameras and everything relate
 ## Scene
 
 Quick access to:
-* Build Camera Operator
 * Active Camera Browser
+* Build Camera Operator
 * Lock Camera to View
 * Motion Blur
   * Shutter
 * Enable/disable Motion Blur with Marker
+* Copy Shutter to Motion Blur Markers
 
 ## Selected Camera
 
