@@ -11,15 +11,13 @@ Create the different scene elements separately for more control. Camera and Floo
 Adds an optimized camera to the scene and deletes the default camera. Multiple cameras can be added at any time.  
 
 Has the following optimizations:
-* Location and rotation
-* Naming 'CAM.01', 'CAM.02', etc
+* Location and Rotation
+* Naming 'CAM.001', 'CAM.002', etc
 * Show Name in Viewport
 * Focal Length
 * Focus Distance
 * Clip Start and Clip End
 * Passepartout Alpha
-* Viewport
-  * Hide Relationship Lines
 
 ### Collection 'Cameras'
 Newly built cameras are automatically placed in the Outliner Collection 'Cameras', which will be created if it doesn't exist yet.
@@ -32,7 +30,8 @@ Has the following optimizations:
 * Shadow Catcher with minimal Ray Visibility (Cycles)
 * Disable Selection
 * Normal Edit modifier - 'Normal Direction'
-* Viewport
+* Viewport Display:
+  * HIDE Relationship Lines
   * Backface Culling ON
 
 ### Normal Direction
@@ -48,9 +47,9 @@ Adds a world shader 'Fuzzy World' to the scene and replaces any existing world s
 Adds an optimized sunlight to the scene and deletes the default light. Replaces any existing 'Sun'.
 
 Has the following optimizations:
-* Location and rotation
-* Strength
-* Angle
+* Location and Rotation
+* Light Strength
+* Light Angle
 * Contact Shadows ON
 
 ### Collection 'Set'
@@ -60,10 +59,10 @@ Newly built Sun is automatically placed in the Outliner Collection 'Set', which 
 Adds an optimized sunlight to function as a backlight to the scene. Replaces any existing 'Backlight'.
 
 Has the following optimizations:
-* Location and rotation
-* Strength
-* Specular set to zero
-* Angle
+* Location and Rotation
+* Light Strength
+* Light Specular to zero
+* Light Angle
 * Contact Shadows ON
 
 ### Collection 'Set'
@@ -80,13 +79,13 @@ Optimizes the following:
 * Bloom ON
   * Threshold
   * Radius
-* Depth of Field 
+* Depth of Field:
   * Jitter Camera ON
-* Screen Space Reflections _- doesn't change ON/OFF state_
+* Screen Space Reflections:
   * Refraction ON
   * Half Res Trace OFF
   * Trace Precision
-* Shadows 
+* Shadows:
   * Cube Size
   * Cascade Size
   * Soft Shadows ON
