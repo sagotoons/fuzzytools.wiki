@@ -79,6 +79,7 @@ Optimizes the following EEVEE settings in the Render Properties:
   * Threshold
   * Radius
 * Depth of Field:
+  * Max Size
   * Jitter Camera ON
 * Screen Space Reflections:
   * Refraction ON
