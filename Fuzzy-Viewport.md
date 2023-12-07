@@ -1,9 +1,19 @@
-Quick access to different settings related to viewport.
+Quick access to different properties related to the viewport.
 
-Viewport Lens Angle
+In the panel header:
+* Viewport Lens Angle
 
-## Simplify
+## Simplify (Viewport)
+* Subdivision
+* Hair
 
 ## Hair
+* Curves Shape Type
+* Hair Visibility - Show All/Hide All
 
 ## Viewport Display
+* Local:
+  * Relationship Lines
+  * Backface Culling
+* Object:
+  * Show in Front
