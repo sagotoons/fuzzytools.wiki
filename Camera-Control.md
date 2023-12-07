@@ -4,7 +4,9 @@ Gives quick access to different settings regarding cameras and everything relate
 
 Quick access to:
 * Active Camera Browser
-* Build Camera Operator
+* Select the Active Camera
+* Align Camera to View
+* Build Camera
 * Lock Camera to View
 * Motion Blur
   * Shutter
@@ -14,7 +16,9 @@ Quick access to:
 ## Selected Camera
 
 Quick access to:
+* Make Selected Camera Active
 * Bind Camera to Marker
+* Rename Cameras as Alphabetic Variants
 * Focal Length
 * Show Name and Limits
 * Clip Start and End
@@ -22,4 +26,5 @@ Quick access to:
 * DoF
   * Focus Object
   * Focus Distance
+  * Distance to 3D Cursor as Focus Distance
   * F-Stop
