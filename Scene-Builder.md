@@ -1,11 +1,16 @@
 # Build All - POP!
-Executes all operators under 'Build in Parts' at once.  
+Executes all operators under 'Build in Parts' at once.
+
+![Build All](https://github.com/sagotoons/fuzzytools/blob/f3716b76bbcdbd0bbb631c68eb08386e1e4bce0d/images/SceneBuilder_BuildAll.png)
+
 
 _Pro tip: place the operator under Quick Favorites (Q) for even quicker results._
 
 # Build in Parts
 
 Create the different scene elements separately for more control. Camera and Floor are helpful for animation. The rest are helpful for lighting and rendering.
+
+![Build in Parts](https://github.com/sagotoons/fuzzytools/blob/f3716b76bbcdbd0bbb631c68eb08386e1e4bce0d/images/SceneBuilder_BuildInParts.png)
 
 ## `Camera`
 Adds an optimized camera to the scene and deletes the default camera.
