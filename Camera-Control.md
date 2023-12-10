@@ -1,6 +1,7 @@
 Gives quick access to different settings regarding cameras and everything related.
 
 ## Scene
+![Scene](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/CameraControl_Scene.png)
 
 Quick access to:
 * Active Camera Browser
@@ -14,6 +15,8 @@ Quick access to:
 * Copy Shutter to Motion Blur Markers
 
 ## Selected Camera
+
+![Selected Camera](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/CameraControl_SelectedCamera.png)
 
 Quick access to:
 * Make Selected Camera Active
