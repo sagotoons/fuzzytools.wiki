@@ -3,25 +3,25 @@ Gives quick access to different settings regarding cameras and everything relate
 ## Scene
 ![Scene](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/CameraControl_Scene.png)
 
-Quick access to:
+Properties:
 * Active Camera Browser
-* Select the Active Camera
-* Align Camera to View
-* Build Camera
 * Lock Camera to View
 * Motion Blur
   * Shutter
-* Enable/disable Motion Blur with Marker
-* Copy Shutter to Motion Blur Markers
+
+
+Operators:
+1. Select the Active Camera
+2. Align Camera to View
+3. Build Camera
+4. Enable/disable Motion Blur with Marker
+5. Copy Shutter to Motion Blur Markers
 
 ## Selected Camera
 
 ![Selected Camera](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/CameraControl_SelectedCamera.png)
 
-Quick access to:
-* Make Selected Camera Active
-* Bind Camera to Marker
-* Rename Cameras as Alphabetic Variants
+Properties:
 * Focal Length
 * Show Name and Limits
 * Clip Start and End
@@ -29,5 +29,10 @@ Quick access to:
 * DoF
   * Focus Object
   * Focus Distance
-  * Distance to 3D Cursor as Focus Distance
   * F-Stop
+
+Operators:
+1. Make Selected Camera Active
+2. Bind Camera to Marker
+3. Rename Cameras as Alphabetic Variants
+4. Distance to 3D Cursor as Focus Distance
