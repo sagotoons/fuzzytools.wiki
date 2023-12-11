@@ -27,6 +27,9 @@ Has the following optimizations:
 ### Collection 'Cameras'
 Newly built cameras are automatically placed in the outliner collection 'Cameras' (will be created if it doesn't exist yet).
 
+![Collection Cameras](https://github.com/sagotoons/fuzzytools/blob/85f85acad83d7bb124ced1146dc234449b266528/images/Collection_Cameras.png)
+
+
 ## `Floor`
 Adds a plane 'Fuzzy floor' to the scene. Deletes the default cube and replaces any existing 'Fuzzy floor'.
 
@@ -45,6 +48,8 @@ Fuzzy floor has a Normal Edit modifier to adjust the normal direction of the flo
 ### Collection 'Set'
 Newly built Fuzzy floor and floor_normal are automatically placed in the outliner collection 'Set' (will be created if it doesn't exist yet).
 
+![Collection Set](https://github.com/sagotoons/fuzzytools/blob/85f85acad83d7bb124ced1146dc234449b266528/images/Collection_Set_Floor.png)
+
 ## `Sky`
 Adds a world shader 'Fuzzy World' to the scene and replaces any existing world shader.
 
@@ -60,6 +65,8 @@ Has the following optimizations:
 ### Collection 'Set'
 Newly built Sun is automatically placed in the Outliner Collection 'Set' (will be created if it doesn't exist yet).
 
+![Collection Set](https://github.com/sagotoons/fuzzytools/blob/85f85acad83d7bb124ced1146dc234449b266528/images/Collection_Set_Sun.png)
+
 ## `Rim Light`
 Adds an optimized sunlight 'RimLight' to function as a rim light to the scene.
 
@@ -73,6 +80,8 @@ Has the following optimizations:
 
 ### Collection 'Set'
 Newly built RimLight is automatically placed in the outliner collection 'Set' (will be created if it doesn't exist yet).
+
+![Collection Set](https://github.com/sagotoons/fuzzytools/blob/85f85acad83d7bb124ced1146dc234449b266528/images/Collection_Set_RimLight.png)
 
 ## `Optimize EEVEE`
 Optimizes the following EEVEE settings in the Render Properties:
