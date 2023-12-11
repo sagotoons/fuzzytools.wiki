@@ -1,6 +1,6 @@
 Some properties of the background, world lighting and floor can be changed and animated in the panels below, so it's not required to go into the shaders.
 
-## Sky
+# Sky
 Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Controls the sky or background color. Does not affect the lighting on 3d objects.
 
 ![Sky](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_Sky.png)
@@ -11,7 +11,7 @@ Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. 
 * **WORLD ICON** - Use global world coordinates for Linear Gradient. Default OFF.
 * **Scale from Horizon** - Scale gradient from horizon.
 
-## HDRI
+# HDRI
 Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Affects the lighting on 3d objects.
 
 ![HDRI](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_HDRI.png)
@@ -19,7 +19,7 @@ Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. 
 * **Rotation** - Rotation of the HDRI environment texture.
 * **Strength** - Strength of the HDRI World shader.
 
-## Floor Shadow 
+# Floor Shadow 
 Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allows for adjusting the shadows, and by that the transparency, on the floor.  
 By default can be ignored. EEVEE only.
 
