@@ -15,7 +15,7 @@ Create the different scene elements separately for more control. Camera and Floo
 ## `Camera`
 Adds an optimized camera to the scene and deletes the default camera.
 
-Has the following optimizations:
+Has the following optimized:
 * Location and Rotation
 * Naming 'CAM.001', 'CAM.002', etc
 * Show Name in Viewport
@@ -33,7 +33,7 @@ Newly built cameras are automatically placed in the outliner collection 'Cameras
 ## `Floor`
 Adds a plane 'Fuzzy floor' to the scene. Deletes the default cube and replaces any existing 'Fuzzy floor'.
 
-Has the following optimizations:
+Has the following optimized:
 * Shadow Only shader (EEVEE)
 * Shadow Catcher and minimal Ray Visibility (Cycles)
 * Disabled Selection
@@ -56,7 +56,7 @@ Adds a world shader 'Fuzzy World' to the scene and replaces any existing world s
 ## `Sun`
 Adds an optimized sunlight 'Sun' to the scene and deletes the default light.
 
-Has the following optimizations:
+Has the following optimized:
 * Location and Rotation
 * Light Strength
 * Light Angle
@@ -70,7 +70,7 @@ Newly built Sun is automatically placed in the Outliner Collection 'Set' (will b
 ## `Rim Light`
 Adds an optimized sunlight 'RimLight' to function as a rim light to the scene.
 
-Has the following optimizations:
+Has the following optimized:
 * Location and Rotation
 * Light Strength
 * Light Specular to zero (EEVEE)
