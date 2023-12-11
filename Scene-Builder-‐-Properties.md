@@ -5,19 +5,19 @@ Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. 
 
 ![Sky](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_Sky.png)
 
-* **Colors** - Set the primary and secondary color for the background, with option to switch the colors
-* **Gradient** - Enable/disable gradient background. Default ON
-* **Radial/Linear** - Set gradient background to Radial or Linear. Default Radial
-* **WORLD ICON** - Use global world coordinates for Linear Gradient. Default OFF
-* **Scale from Horizon** - Scale gradient from horizon
+* **Colors** - Set the primary and secondary color for the background, with option to switch the colors.
+* **Gradient** - Enable/disable gradient background. Default ON.
+* **Radial/Linear** - Set gradient background to Radial or Linear. Default Radial.
+* **WORLD ICON** - Use global world coordinates for Linear Gradient. Default OFF.
+* **Scale from Horizon** - Scale gradient from horizon.
 
 ## HDRI
 Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Affects the lighting on 3d objects.
 
 ![HDRI](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_HDRI.png)
 
-* **Rotation** - Rotation of the HDRI environment texture
-* **Strength** - Strength of the HDRI World shader
+* **Rotation** - Rotation of the HDRI environment texture.
+* **Strength** - Strength of the HDRI World shader.
 
 ## Floor Shadow 
 Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allows for adjusting the shadows, and by that the transparency, on the floor.  
@@ -25,5 +25,5 @@ By default can be ignored. EEVEE only.
 
 ![Floor Shadow](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_FloorShadow.png)
 
-* **Clamp Min** - Brightens the darkest part of the floor shadow
-* **Dodge** - Brightens the brightest part of the floor
+* **Clamp Min** - Brightens the darkest part of the floor shadow.
+* **Dodge** - Brightens the brightest part of the floor.
