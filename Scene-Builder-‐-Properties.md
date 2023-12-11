@@ -1,28 +1,29 @@
-About
+Some properties of the background, world lighting and floor can be changed and animated in the panels below, so it's not required to go into the shaders.
 
 ## Sky
-Controls the sky or background color. Does not affect the lighting on 3d objects. Requires World shader 'Fuzzy World' to be created with the 'Sky' operator in Scene Builder.  
+Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Controls the sky or background color. Does not affect the lighting on 3d objects.
 
 ![Sky](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_Sky.png)
 
-* Colors - set the color(s) for the background
-* Gradient - enable/disable gradient background
-  * Radial/Linear
-  * Use Global Coordinates
-  * Scale from Horizon
+* **Colors** - Set the primary and secondary color for the background, with option to switch the colors
+* **Gradient** - Enable/disable gradient background. Default ON
+* **Radial/Linear** - Set gradient background to Radial or Linear. Default Radial
+* **WORLD ICON** - Use global world coordinates for Linear Gradient. Default OFF
+* **Scale from Horizon** - Scale gradient from horizon
 
 ## HDRI
-Requires World Shader 'Fuzzy World' to be created with the 'Sky' operator in Scene Builder.  
+Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Affects the lighting on 3d objects.
 
 ![HDRI](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_HDRI.png)
 
-* **Rotation** - rotation of the HDRI environment texture
-* **Strength** - strength of the HDRI World shader
+* **Rotation** - Rotation of the HDRI environment texture
+* **Strength** - Strength of the HDRI World shader
 
-## Floor Shadow
-_Requires 'Fuzzy floor' to be created with the 'Floor' operator in Scene Builder._  
+## Floor Shadow 
+Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allows for adjusting the shadows, and by that the transparency, on the floor.  
+By default can be ignored. EEVEE only.
 
 ![Floor Shadow](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_FloorShadow.png)
 
-* **Clamp Min** - brightens the darkest part of the floor shadow
-* **Dodge** - brightens the brightest part of the floor
+* **Clamp Min** - Brightens the darkest part of the floor shadow
+* **Dodge** - Brightens the brightest part of the floor
