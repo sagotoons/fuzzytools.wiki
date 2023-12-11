@@ -3,9 +3,10 @@ Camera Control gives quick access to different properties and operators regardin
 # Scene
 ![Scene](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/CameraControl_Scene.png)
 
-**Properties:** Active Camera Browser, Lock Camera to View, Motion Blur, and Motion Blur Shutter
+**Scene Properties:**  
+Active Camera Browser, Lock Camera to View, Motion Blur, and Motion Blur Shutter.
 
-## Operators
+## Scene Operators
 ![Scene Properties](https://github.com/sagotoons/fuzzytools/blob/46d51e7c7205faa9f8f2a9674de8313e0daec41e/images/CameraControl_Scene_operators.png)
 
 ### 1. Select the Active Camera
@@ -17,9 +18,10 @@ Camera Control gives quick access to different properties and operators regardin
 # Selected Camera
 ![Selected Camera](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/CameraControl_SelectedCamera.png)
 
-**Properties:** Focal Length, Show Name and Limits, Clip Start and End, Passepartout, DoF, Focus Object, Focus Distance, and F-Stop.
+**Selected Camera Properties:**  
+Focal Length, Show Name and Limits, Clip Start and End, Passepartout, DoF, Focus Object, Focus Distance, and F-Stop.
 
-## Operators
+## Selected Camera Operators
 ![Selected Camera Operators](https://github.com/sagotoons/fuzzytools/blob/46d51e7c7205faa9f8f2a9674de8313e0daec41e/images/CameraControl_SelectedCamera_operators.png)
 
 ### 1. Make Selected Camera Active
