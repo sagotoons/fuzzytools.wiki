@@ -1,4 +1,4 @@
-Some properties of the background, world lighting and floor can be changed and animated in the panels below, so it's not required to go into the shaders.
+Some properties of the background (sky), world lighting and floor can be changed and animated in the panels listed below, which makes it unnecessary to go into the shader nodes.
 
 # Sky
 Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Controls the sky or background color. Does not affect the lighting on 3d objects.
