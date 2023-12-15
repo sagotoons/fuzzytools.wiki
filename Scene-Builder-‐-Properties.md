@@ -27,4 +27,4 @@ Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allo
 * **Clamp Min** - Brightens the darkest part of the floor shadow.
 * **Dodge** - Brightens the brightest part of the floor.
 
-<img src="https://github.com/sagotoons/fuzzytools/blob/641368a88b248b5bddd49cab3ee0032d280de722/images/floor_clampDodge.png" height="450">
+<img src="https://github.com/sagotoons/fuzzytools/blob/641368a88b248b5bddd49cab3ee0032d280de722/images/floor_clampDodge.png" width="450">
