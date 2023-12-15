@@ -42,8 +42,17 @@ Has the following optimized:
   * HIDE Relationship Lines
   * Backface Culling ON
 
-### Normal Direction
-Fuzzy floor has a Normal Edit modifier to adjust the normal direction of the floor object. As a target, empty object 'floor_normal' (disabled from viewport) is placed in the scene. Loosely speaking, shadows cast towards the empty object will not appear on Fuzzy floor with the Normal Edit Modifier. To manipulate the shadows cast on Fuzzy Floor, adjust the empty object's location.
+### Normal Edit Modifier 'Normal Direction'
+Because EEVEE does not allow the use of light groups, Fuzzy floor has a Normal Edit modifier to adjust the normal direction of the floor object. As a target, empty object 'floor_normal' (disabled from viewport) is placed in the scene.
+ 
+<img src="https://github.com/sagotoons/fuzzytools/blob/f9d28922cf3678c527881301ce0df670cd189110/images/floorNormal_3DView.png" width="425">
+
+With the Normal Edit Modifier, shadows cast in specific directions will not appear on Fuzzy Floor depending on the empty object's position relative to the floor's origin. To manipulate the shadows cast on Fuzzy Floor, adjust the empty object's location.
+
+<img src="https://github.com/sagotoons/fuzzytools/blob/f9d28922cf3678c527881301ce0df670cd189110/images/floorNormal_front.png" width="360">
+<img src="https://github.com/sagotoons/fuzzytools/blob/f9d28922cf3678c527881301ce0df670cd189110/images/floorNormal_back.png" width="360">
+
+_Either shadows from Sun or RimLight are visible, depending on location of Empty 'floor_normal'._
 
 ### Collection 'Set'
 Newly built Fuzzy floor and floor_normal are automatically placed in the outliner collection 'Set' (will be created if it doesn't exist yet).
