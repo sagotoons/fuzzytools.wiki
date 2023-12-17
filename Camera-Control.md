@@ -37,8 +37,7 @@ Bind the selected camera to a marker on the current frame. Requires an animation
 ### 3. `Rename as Variant` \*
 Rename selected cameras as alphabetic variants of active camera. Requires at least 2 cameras to be selected.  
 
-<img src="https://github.com/sagotoons/fuzzytools/blob/d6d4dc248561cbdbdcea73f95173f999a488a9a5/images/renameVariant_before.png" width="480">
-<img src="https://github.com/sagotoons/fuzzytools/blob/d6d4dc248561cbdbdcea73f95173f999a488a9a5/images/renameVariant_after.png" width="480">
+<img src="https://github.com/sagotoons/fuzzytools/blob/d6d4dc248561cbdbdcea73f95173f999a488a9a5/images/renameVariant_before.png" width="480"> <img src="https://github.com/sagotoons/fuzzytools/blob/d6d4dc248561cbdbdcea73f95173f999a488a9a5/images/renameVariant_after.png" width="480">
 
 _Note: only works with naming convention 'CAM.###'_
 
