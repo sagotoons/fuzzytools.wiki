@@ -28,3 +28,10 @@ Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allo
 * **Dodge** - Brightens the brightest part of the floor.
 
 <img src="https://github.com/sagotoons/fuzzytools/blob/641368a88b248b5bddd49cab3ee0032d280de722/images/floor_clampDodge.png" width="450">
+
+## Animating Scene Builder Properties
+All custom properties in Scene Builder can be animated, but the shader properties controlled by these custom properties don't update automatically in the viewport during a frame change. An option (button) 'Scene Animation' is added in the Scene Builder header to still update the properties, but due to a slight drop in frame rate this option is disabled by default.
+ 
+![](https://github.com/sagotoons/fuzzytools/blob/46b72fda093daffedfc808f7763f19d9fa7f07c6/images/sceneBuilder_animate.png)
+
+This option is enabled automatically during rendering.
