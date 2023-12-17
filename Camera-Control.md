@@ -15,7 +15,14 @@ Active Camera Browser, Lock Camera to View, Motion Blur, and Motion Blur Shutter
 Same operator from Scene Builder. Adds an optimized camera to the scene and deletes the default camera.
 
 ### 4. `Motion Blur On/Off` \*
-Add a marker to enable or disable motion blur at current frame.
+Add a marker to enable or disable motion blur at current frame. Shutter time can also be controlled with an 'mblur_on' marker.  
+Valid motion blur naming are 'mblur_on', 'mblur_off', 'mblur_on 0.5', 'mblur_on0.5', and 'mblur_on_0.5'.
+
+Once a motion blur marker is added to the timeline, the option (button) 'Scene Animate' appears in the Camera Control header. Enabling it will update Motion Blur and Shutter during a frame change.
+
+![](https://github.com/sagotoons/fuzzytools/blob/d6d4dc248561cbdbdcea73f95173f999a488a9a5/images/cameraControl_animate.png)
+
+Since this option is enabled automatically during rendering, it could potentially be ignored.
 
 ### 5. `Copy Shutter to Markers` \*
 Copy current shutter time to selected 'mblur_on' markers. 
