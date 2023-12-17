@@ -30,13 +30,15 @@ Focal Length, Show Name and Limits, Clip Start and End, Passepartout, DoF, Focus
 ![Selected Camera Operators](https://github.com/sagotoons/fuzzytools/blob/46d51e7c7205faa9f8f2a9674de8313e0daec41e/images/CameraControl_SelectedCamera_operators.png)
 
 ### 1. `Make Selected Camera Active`
-Set selected camera as the active camera for this scene.
 
 ### 2. `Bind Camera to Marker`
 Bind the selected camera to a marker on the current frame. Requires an animation editor to be open.
 
 ### 3. `Rename as Variant` \*
 Rename selected cameras as alphabetic variants of active camera. Requires at least 2 cameras to be selected.  
+
+<img src="https://github.com/sagotoons/fuzzytools/blob/d6d4dc248561cbdbdcea73f95173f999a488a9a5/images/renameVariant_before.png" width="480">
+<img src="https://github.com/sagotoons/fuzzytools/blob/d6d4dc248561cbdbdcea73f95173f999a488a9a5/images/renameVariant_after.png" width="480">
 
 _Note: only works with naming convention 'CAM.###'_
 
