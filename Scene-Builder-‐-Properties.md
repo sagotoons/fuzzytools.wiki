@@ -29,7 +29,7 @@ Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allo
 
 <img src="https://github.com/sagotoons/fuzzytools/blob/641368a88b248b5bddd49cab3ee0032d280de722/images/floor_clampDodge.png" width="450">
 
-* **Brightness** - Tweaks the value of the floor shadows.
+* **Brightness** - Tweaks the value of the floor shadow.
 * **Floor Holdout** - Sets the non-shadow parts of the floor to transparent. Useful when Properties > Render > Transparent is enabled.
 The option appears once World shader 'Fuzzy World' is created.
 
