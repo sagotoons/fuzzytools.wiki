@@ -29,7 +29,7 @@ Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allo
 
 <img src="https://github.com/sagotoons/fuzzytools/blob/641368a88b248b5bddd49cab3ee0032d280de722/images/floor_clampDodge.png" width="450">
 
-* **Floor Holdout** - Sets floor as zero alpha transparency. Useful when Properties > Render > Transparent is enabled.
+* **Floor Holdout** - Sets the non-shadow parts of the floor to transparent. Useful when Properties > Render > Transparent is enabled.
 Appears once World shader 'Fuzzy World' is created.
 
 <img src="https://github.com/sagotoons/fuzzytools/blob/affa93bc1957c1f1a1496f132c9cb43a07c44e6c/images/FloorHoldout_disabled.png" width="320">
