@@ -1,5 +1,5 @@
 [HOME](https://github.com/sagotoons/fuzzytools/wiki)
 - [Scene Builder](https://github.com/sagotoons/fuzzytools/wiki/Scene-Builder)
   * [Scene Builder - Properties](https://github.com/sagotoons/fuzzytools/wiki/Scene-Builder-‐-Properties)
-- [Fuzzy Viewport](https://github.com/sagotoons/fuzzytools/wiki/Fuzzy-Viewport)
+- [Fuzzy View](https://github.com/sagotoons/fuzzytools/wiki/Fuzzy-Viewport)
 - [Camera Control](https://github.com/sagotoons/fuzzytools/wiki/Camera-Control)
