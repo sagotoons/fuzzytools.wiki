@@ -1,22 +1,22 @@
 Camera Control gives quick access to different properties and operators regarding cameras and everything related.
 
 # Scene
-![Scene](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/CameraControl_Scene.png)
 
-**Scene Properties:**  
-Active Camera Browser, Lock Camera to View, Motion Blur, and Motion Blur Shutter.
+![Scene Properties](https://github.com/sagotoons/fuzzytools/blob/df9f551ee9aefe9b78fbfaef193787cfb321b750/images/CameraControl_Scene_v2_operators.png)
 
-## Scene Operators
-![Scene Properties](https://github.com/sagotoons/fuzzytools/blob/46d51e7c7205faa9f8f2a9674de8313e0daec41e/images/CameraControl_Scene_operators.png)
+**Scene Properties:** Active Camera Browser, Lock Camera to View, Motion Blur, and Motion Blur Shutter.
+
+### Scene Operators:
 
 #### 1. `Select the Active Camera`
-#### 2. `Align Camera to View`
-#### 3. `Build Camera` \*
+#### 2. `View Camera`
+#### 3. `Align Camera to View`
+#### 4. `Build Camera` \*
 Same operator from Scene Builder. Adds an optimized camera to the scene and deletes the default camera.
 
-#### 4. `Motion Blur On/Off` \*
+#### 5 & 6. `Motion Blur On/Off` \*
 Add a marker to enable or disable motion blur at current frame. Shutter time can also be controlled with an 'mblur_on' marker.  
-Valid motion blur marker naming: 
+Valid motion blur marker names: 
 - `mblur_off`
 - `mblur_on`
 - `mblur_on 0.5` /  `mblur_on0.5` /  `mblur_on_0.5`
@@ -27,17 +27,16 @@ Once a motion blur marker is added to the timeline, the option (button) 'Scene A
 
 _This option is enabled automatically during rendering._
 
-#### 5. `Copy Shutter to Markers` \*
+#### 7. `Copy Shutter to Markers` \*
 Copy current shutter time to selected 'mblur_on' markers. 
 
 # Selected Camera
-![Selected Camera](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/CameraControl_SelectedCamera.png)
 
-**Selected Camera Properties:**  
-Focal Length, Show Name and Limits, Clip Start and End, Passepartout, DoF, Focus Object, Focus Distance, and F-Stop.
+![Selected Camera Operators](https://github.com/sagotoons/fuzzytools/blob/df9f551ee9aefe9b78fbfaef193787cfb321b750/images/CameraControl_SelectedCamera_v2_operators.png)
 
-## Selected Camera Operators
-![Selected Camera Operators](https://github.com/sagotoons/fuzzytools/blob/46d51e7c7205faa9f8f2a9674de8313e0daec41e/images/CameraControl_SelectedCamera_operators.png)
+**Selected Camera Properties:** Focal Length, Show Name and Limits, Clip Start and End, Passepartout, DoF, Focus Object, Focus Distance, and F-Stop.
+
+### Selected Camera Operators:
 
 #### 1. `Make Selected Camera Active`
 
