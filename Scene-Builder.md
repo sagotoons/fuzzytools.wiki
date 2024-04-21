@@ -98,6 +98,8 @@ Optimizes the following EEVEE settings in the Render Properties:
 * Render Engine EEVEE
 * Ambient Occlusion ON
   * Distance
+  * Factor
+  * Bent Normals OFF
 * Bloom ON
   * Threshold
   * Radius
