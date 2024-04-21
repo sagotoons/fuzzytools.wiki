@@ -8,7 +8,7 @@ Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. 
 * **Colors** - Set the primary and secondary color for the background, with option to switch the colors.
 * **Gradient** - Enable/disable gradient background. Default ON.
 * **Radial/Linear** - Set gradient background to Radial or Linear. Default Radial.
-* **WORLD ICON** - Use global world coordinates for Linear Gradient. Default OFF.
+* ![](https://github.com/sagotoons/fuzzytools/blob/4b1177c13c6167cfa30af7f1842739bf3debd5bd/images/ICON_EARTH.png) **World Icon** - Use global world coordinates for Linear Gradient. Default OFF. 
 * **Scale from Horizon** - Scale gradient from horizon.
 
 ### Animating Sky Properties
@@ -31,14 +31,15 @@ Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allo
 
 ![Floor Shadow](https://github.com/sagotoons/fuzzytools/blob/50e1b4fc9784d0842adf5e54d262602752c5ab28/images/SceneBuilder_FloorShadow.png)
 
-* **Clamp Min** - Brightens the darkest part of the floor shadow.
-* **Dodge** - Brightens the brightest part of the floor.
+* **Clamp Dark** - Brightens the darkest part of the floor.
+* **Dodge Bright** - Brightens the brightest part of the floor.
 
 <img src="https://github.com/sagotoons/fuzzytools/blob/641368a88b248b5bddd49cab3ee0032d280de722/images/floor_clampDodge.png" width="450">
 
-* **Brightness** - Tweaks the value of the floor shadow.
+* **Value Fix** - Tweaks the value of the floor shadow.
 * **Floor Holdout** - Sets the non-shadow parts of the floor to transparent. Useful when Properties > Render > Transparent is enabled.
 The option appears once World shader 'Fuzzy World' is created.
+* **Film Transparent** - TO DO
 
 <img src="https://github.com/sagotoons/fuzzytools/blob/affa93bc1957c1f1a1496f132c9cb43a07c44e6c/images/FloorHoldout_disabled.png" width="320">
 <img src="https://github.com/sagotoons/fuzzytools/blob/affa93bc1957c1f1a1496f132c9cb43a07c44e6c/images/FloorHoldout_enabled.png" width="320">
