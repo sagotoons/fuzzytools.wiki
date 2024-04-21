@@ -29,7 +29,7 @@ Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. 
 # Floor Shadow 
 Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allows for adjusting the shadows (i.e. the transparency) on the floor. EEVEE only.
 
-![Floor Shadow](https://github.com/sagotoons/fuzzytools/blob/50e1b4fc9784d0842adf5e54d262602752c5ab28/images/SceneBuilder_FloorShadow.png)
+![Floor Shadow](https://github.com/sagotoons/fuzzytools/blob/4c1fdb1b92b6d08bba4ed4758c1d91ab2212e3d5/images/SceneBuilder_FloorShadow_v2.png)
 
 * **Clamp Dark** - Brightens the darkest part of the floor.
 * **Dodge Bright** - Brightens the brightest part of the floor.
