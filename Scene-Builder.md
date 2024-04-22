@@ -57,7 +57,7 @@ _Either shadows from Sun or RimLight are visible, depending on location of Empty
 ### Collection 'Set'
 Newly built Fuzzy floor and floor_normal are automatically placed in the outliner collection 'Set' (will be created if it doesn't exist yet).
 
-![Collection Set](https://github.com/sagotoons/fuzzytools/blob/85f85acad83d7bb124ced1146dc234449b266528/images/Collection_Set_Floor.png)
+![Collection Set](https://github.com/sagotoons/fuzzytools/blob/15eb5cba0b44ef9ad6eb69a4015d4521d42a9ace/images/Collection_Set_Floor.png)
 
 ## `Sky`
 Adds a world shader 'Fuzzy World' to the scene and replaces any existing world shader.
