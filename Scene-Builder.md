@@ -43,16 +43,16 @@ Has the following optimized:
   * Backface Culling ON
 
 ### Normal Edit Modifier 'Normal Direction'
-Because EEVEE does not allow the use of light groups, Fuzzy floor has a Normal Edit modifier to adjust the normal direction of the floor object. As a target, empty object 'floor_normal' is placed in the scene.
+Because EEVEE cannot use light groups, Fuzzy floor has a Normal Edit modifier to adjust the normal direction of the floor object. As a target, empty object 'floor normal' is placed in the scene.
  
-<img src="https://github.com/sagotoons/fuzzytools/blob/f9d28922cf3678c527881301ce0df670cd189110/images/floorNormal_3DView.png" width="425">
+<img src="https://github.com/sagotoons/fuzzytools/blob/58792d3e4d2e0e213dac7c396c3b4d53bf0655d3/images/floorNormal_3DView.png" width="340">
 
-With the Normal Edit Modifier, shadows cast in specific directions will not appear on Fuzzy Floor depending on the empty object's position relative to the floor's origin. To manipulate the shadows cast on Fuzzy Floor, adjust the empty object's location.
+With the Normal Edit Modifier, shadows cast in specific directions will not appear on Fuzzy Floor depending on the empty object's position relative to the floor's origin. To manipulate the shadows cast on Fuzzy floor, adjust the empty object's location.
 
-<img src="https://github.com/sagotoons/fuzzytools/blob/f9d28922cf3678c527881301ce0df670cd189110/images/floorNormal_front.png" width="360">
-<img src="https://github.com/sagotoons/fuzzytools/blob/f9d28922cf3678c527881301ce0df670cd189110/images/floorNormal_back.png" width="360">
+<img src="https://github.com/sagotoons/fuzzytools/blob/58792d3e4d2e0e213dac7c396c3b4d53bf0655d3/images/floorNormal_front.png" width="260">
+<img src="https://github.com/sagotoons/fuzzytools/blob/58792d3e4d2e0e213dac7c396c3b4d53bf0655d3/images/floorNormal_back.png" width="260">
 
-_Either shadows from Sun or RimLight are visible, depending on location of Empty 'floor_normal'._
+_Either shadows from Sun or RimLight are visible, depending on location of Empty 'floor normal'._
 
 ### Collection 'Set'
 Newly built Fuzzy floor and floor_normal are automatically placed in the outliner collection 'Set' (will be created if it doesn't exist yet).
