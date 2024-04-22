@@ -31,10 +31,10 @@ Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allo
 
 ![Floor Shadow](https://github.com/sagotoons/fuzzytools/blob/4c1fdb1b92b6d08bba4ed4758c1d91ab2212e3d5/images/SceneBuilder_FloorShadow_v2.png)
 
-* **Clamp Dark** - Brightens the darkest part of the floor.
-* **Dodge Bright** - Brightens the brightest part of the floor.
+* **Clamp Dark** - Brightens the darkest parts of the floor.
+* **Dodge Bright** - Brightens the brightest parts of the floor.
 
-<img src="https://github.com/sagotoons/fuzzytools/blob/641368a88b248b5bddd49cab3ee0032d280de722/images/floor_clampDodge.png" width="450">
+<img src="https://github.com/sagotoons/fuzzytools/blob/0bcbc32456c2020d877f30e34c808545b7da865b/images/floor_clampDodge.png" width="450">
 
 * **Value Fix** - Tweaks the value of the floor shadow.
 * **Floor Holdout** - Sets the non-shadow parts of the floor to transparent.
