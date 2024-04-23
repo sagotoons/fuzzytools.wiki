@@ -45,12 +45,12 @@ Has the following optimized:
 ### Normal Edit Modifier 'Normal Direction'
 Because EEVEE cannot use light groups, Fuzzy floor has a Normal Edit modifier to adjust the normal direction of the floor object. As a target, empty object 'floor normal' is placed in the scene.
  
-<img src="https://github.com/sagotoons/fuzzytools/blob/58792d3e4d2e0e213dac7c396c3b4d53bf0655d3/images/floorNormal_3DView.png" width="340">
+![Floor Normal Modifier](https://github.com/sagotoons/fuzzytools/blob/94923a8a9bc71c9ee19710cfb9b5e5864b1301d1/images/floorNormal_Modifier.png)
 
-With the Normal Edit Modifier, shadows cast in specific directions will not appear on Fuzzy Floor depending on the empty object's position relative to the floor's origin. To manipulate the shadows cast on Fuzzy floor, adjust the empty object's location.
+With the Normal Edit modifier, shadows cast in specific directions can be hidden on Fuzzy Floor depending on the empty object's position relative to the floor's origin. To manipulate the shadows cast on Fuzzy floor, adjust the empty object's location.
 
-<img src="https://github.com/sagotoons/fuzzytools/blob/58792d3e4d2e0e213dac7c396c3b4d53bf0655d3/images/floorNormal_front.png" width="260">
-<img src="https://github.com/sagotoons/fuzzytools/blob/58792d3e4d2e0e213dac7c396c3b4d53bf0655d3/images/floorNormal_back.png" width="260">
+![Floor Normal Front](https://github.com/sagotoons/fuzzytools/blob/94923a8a9bc71c9ee19710cfb9b5e5864b1301d1/images/floorNormal_front.png)
+![Floor Normal Back](https://github.com/sagotoons/fuzzytools/blob/94923a8a9bc71c9ee19710cfb9b5e5864b1301d1/images/floorNormal_back.png)
 
 _Either shadows from Sun or RimLight are visible, depending on location of Empty 'floor normal'._
 
