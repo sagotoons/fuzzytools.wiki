@@ -1,9 +1,9 @@
-Some properties of the background (sky), world lighting and floor can be changed and animated in the panels listed below, which makes it unnecessary to go into the shader nodes.
+Inside these panels it's possible to adjust some properties of Fuzzy World (world shader) and Fuzzy floor.
 
-# Sky
-Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Controls the sky or background color. Does not affect the lighting on 3d objects.
+# Background
+Appears once world shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Controls the background color. Does not affect the lighting on objects in the scene.
 
-![Sky](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_Sky.png)
+![Background](https://github.com/sagotoons/fuzzytools/blob/417ced51a5fd8fbeff781a31dfe4425d0f473852/images/SceneBuilder_Background.png)
 
 * **Colors** - Set the primary and secondary color for the background, with option to switch the colors.
 * **Gradient** - Enable/disable gradient background. Default ON.
@@ -11,15 +11,15 @@ Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. 
 * ![](https://github.com/sagotoons/fuzzytools/blob/4b1177c13c6167cfa30af7f1842739bf3debd5bd/images/ICON_EARTH.png) **World Icon** - Use global world coordinates for Linear Gradient. Default OFF. 
 * **Scale from Horizon** - Scale gradient from horizon.
 
-### Animating Sky Properties
-All Sky properties can be animated, but these custom properties don't update automatically in the viewport during a frame change. When any Sky property is keyframed, an option (button) 'Scene Animation' appears in the Scene Builder header to update the properties in viewport. Due to a slight drop in frame rate, this option is disabled by default.
+### Animating Background Properties
+All Background properties can be animated, but these custom properties don't update automatically in the viewport during a frame change. When any Background property is keyframed, an option (button) 'Scene Animation' appears in the Scene Builder header to update the properties in viewport. Due to a slight drop in frame rate, this option is disabled by default.
 
 ![](https://github.com/sagotoons/fuzzytools/blob/e5d817cce9a34b1f926998d6797c815f7305bc04/images/sceneBuilder_animate.png)
 
 _This option is enabled automatically during rendering._
 
 # HDRI
-Appears once World shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Affects the lighting on 3d objects.
+Appears once world shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Affects the lighting on 3d objects.
 
 ![HDRI](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_HDRI.png)
 
