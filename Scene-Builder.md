@@ -10,7 +10,7 @@ _Pro tip: place the operator under Quick Favorites (Q) for even quicker results.
 
 Create the different scene elements separately for more control. Camera and Floor are helpful for animation. The rest are helpful for lighting and rendering.
 
-![Build in Parts](https://github.com/sagotoons/fuzzytools/blob/f3716b76bbcdbd0bbb631c68eb08386e1e4bce0d/images/SceneBuilder_BuildInParts.png)
+![Build in Parts](https://github.com/sagotoons/fuzzytools/blob/eeba2bb331d274fb1c2573a31aa519794d8fc59e/images/SceneBuilder_BuildInParts.png)
 
 ## `Camera`
 Adds an optimized camera to the scene and deletes the default camera.
