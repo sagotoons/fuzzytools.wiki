@@ -110,6 +110,8 @@ Optimizes the following EEVEE settings in the Render Properties:
   * Refraction ON
   * Half Res Trace OFF
   * Trace Precision
+* Motion Blur:
+  * Position Start on Frame _(other options will crash Blender with animated Motion Blur)_
 * Shadows:
   * Cube Size
   * Cascade Size
