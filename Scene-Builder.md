@@ -40,7 +40,6 @@ Has the following optimized:
 * Normal Edit modifier - 'Normal Direction'
 * Viewport Display:
   * HIDE Relationship Lines
-  * Backface Culling ON
 
 ### Normal Edit Modifier 'Normal Direction'
 Because EEVEE cannot use light groups, Fuzzy floor has a Normal Edit modifier to adjust the normal direction of the floor object. As a target, empty object 'floor normal' is placed in the scene.
