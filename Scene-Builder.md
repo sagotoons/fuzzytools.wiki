@@ -82,7 +82,6 @@ Has the following optimized:
 * Location and Rotation
 * Light Strength
 * Light Specular to 0.1 (EEVEE)
-* Disable Glossy Ray Visibility (Cycles)
 * Light Angle
 * Contact Shadows ON (EEVEE)
 
@@ -110,7 +109,7 @@ Optimizes the following EEVEE settings in the Render Properties:
   * Half Res Trace OFF
   * Trace Precision
 * Motion Blur:
-  * Position Start on Frame _(other options will crash Blender with animated Motion Blur)_
+  * Position Start on Frame _(other options might crash Blender with animated Motion Blur)_
 * Shadows:
   * Cube Size
   * Cascade Size
