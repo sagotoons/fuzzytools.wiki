@@ -51,7 +51,7 @@ Rename selected cameras as alphabetic variants of active camera. Requires at lea
 _Note: only works with naming convention 'CAM.###'_
 
 #### 4. `Eye Dropper Depth`
-Sample depth from the 3D view to set the Focus distance.
+Sample depth from the 3D view to set the Focus Distance.
 
 ***
 _\* Unique Fuzzy Tools Operator_
