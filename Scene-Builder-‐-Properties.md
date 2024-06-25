@@ -12,7 +12,7 @@ Appears once world shader 'Fuzzy World' is created with 'Sky' in Scene Builder. 
 * **Scale from Horizon** - Scale gradient from horizon.
 
 ### Animating Background Properties
-All Background properties can be animated, but these custom properties don't update automatically in the viewport during a frame change. When any Background property is keyframed, an option (button) 'Scene Animation' appears in the Scene Builder header to update the properties in viewport. Due to a slight drop in frame rate, this option is disabled by default.
+All Background properties can be animated, but these custom properties don't update automatically in the viewport during a frame change. When any Background property is keyframed, an option (button) 'Scene Animate' appears in the Scene Builder header to update the properties in viewport. Due to a slight drop in frame rate, this option is disabled by default.
 
 ![](https://github.com/sagotoons/fuzzytools/blob/e5d817cce9a34b1f926998d6797c815f7305bc04/images/sceneBuilder_animate.png)
 
