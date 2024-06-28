@@ -81,9 +81,9 @@ Adds an optimized sunlight 'RimLight' to function as a rim light to the scene.
 Has the following optimized:
 * Location and Rotation
 * Light Strength
-* Light Specular to 0.1 (EEVEE)
+* Light Specular to 0.1
 * Light Angle
-* Contact Shadows ON (EEVEE)
+* Contact Shadows ON
 
 ### Collection 'Set'
 Newly built RimLight is automatically placed in the outliner collection 'Set' (will be created if it doesn't exist yet).
