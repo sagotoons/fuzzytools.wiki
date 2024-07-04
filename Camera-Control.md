@@ -2,28 +2,29 @@ Camera Control gives quick access to different properties and operators regardin
 
 # Scene
 
-![Scene Properties](https://github.com/sagotoons/fuzzytools/blob/df9f551ee9aefe9b78fbfaef193787cfb321b750/images/CameraControl_Scene_v2_operators.png)
+![Scene Properties](https://github.com/sagotoons/fuzzytools/blob/d58d796b1da9d84da12c4c8f1c3a9816cd754e75/images/CameraControl_Scene_v3_operators.png)
 
-**Scene Properties:** Active Camera Browser, Lock Camera to View, Motion Blur, and Motion Blur Shutter.
+**Scene Properties:** various Active Camera properties, Lock Camera to View, Motion Blur, and Motion Blur Shutter.
 
 ### Scene Operators:
 
 #### 1. `Select the Active Camera`
-#### 2. `View Camera`
-#### 3. `Align Camera to View`
-#### 4. `Build Camera` \*
+#### 2. `Build Camera` \*
 Same operator from Scene Builder. Adds an optimized camera to the scene and deletes the default camera.
-
-#### 5 & 6. `Motion Blur On/Off` \*
+#### 3. `View Camera`
+#### 4. `Align Camera to View`
+#### 5. `Copy Passepartout` \*
+Copy the Passepartout Alpha of Active Camera to all cameras.
+#### 6. `Motion Blur On/Off` \*
 Add a marker to enable or disable motion blur at current frame. Shutter time can also be controlled with an 'mblur_on' marker.  
 Valid motion blur marker names: 
 - `mblur_off`
 - `mblur_on`
 - `mblur_on 0.5` /  `mblur_on0.5` /  `mblur_on_0.5`
 
-Once a motion blur marker is added to the timeline, the option (button) 'Scene Animate' appears in the Camera Control panel header. Enabling it will update Motion Blur and Shutter during a frame change.
+Once a motion blur marker is added to the timeline, the operator 'Scene Animation' appears beside the 'Marker' label. Enabling it will update Motion Blur and Shutter during a frame change.
 
-![](https://github.com/sagotoons/fuzzytools/blob/893d09713620a9ab2bb343070e502e6572fb7f2b/images/cameraControl_animate.png)
+![](https://github.com/sagotoons/fuzzytools/blob/815e6c828da600ca1a8dbdbb45fa54d198c4e9ed/images/MotionBlur_SceneAnimation.png)
 
 _This option is enabled automatically during rendering._
 
@@ -32,9 +33,9 @@ Copy current shutter time to selected 'mblur_on' markers.
 
 # Selected Camera
 
-![Selected Camera Operators](https://github.com/sagotoons/fuzzytools/blob/df9f551ee9aefe9b78fbfaef193787cfb321b750/images/CameraControl_SelectedCamera_v2_operators.png)
+![Selected Camera Operators](https://github.com/sagotoons/fuzzytools/blob/d58d796b1da9d84da12c4c8f1c3a9816cd754e75/images/CameraControl_SelectedCamera_v3_operators.png)
 
-**Selected Camera Properties:** Focal Length, Show Name and Limits, Clip Start and End, Passepartout, DoF, Focus Object, Focus Distance, and F-Stop.
+**Selected Camera Properties:** Focal Length, Show Name and Limits, Clip Start and End, DoF, Focus Object, Focus Distance, and F-Stop.
 
 ### Selected Camera Operators:
 
