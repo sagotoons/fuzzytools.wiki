@@ -3,3 +3,4 @@
   * [Scene Builder - Properties](https://github.com/sagotoons/fuzzytools/wiki/Scene-Builder-‐-Properties)
 - [Fuzzy View](https://github.com/sagotoons/fuzzytools/wiki/Fuzzy-View)
 - [Camera Control](https://github.com/sagotoons/fuzzytools/wiki/Camera-Control)
+- [Move Keyframes and Markers](https://github.com/sagotoons/fuzzytools/wiki/Operator-‐-Move-Keyframes-and-Markers)
