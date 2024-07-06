@@ -8,6 +8,7 @@ Fuzzy Tools has some focus on hair, but any project without hair can still heavi
   * [Scene Builder - Properties](https://github.com/sagotoons/fuzzytools/wiki/Scene-Builder-‐-Properties)
 - [Fuzzy View](https://github.com/sagotoons/fuzzytools/wiki/Fuzzy-View)
 - [Camera Control](https://github.com/sagotoons/fuzzytools/wiki/Camera-Control)
+- [Move Keyframes and Markers](https://github.com/sagotoons/fuzzytools/wiki/Operator-‐-Move-Keyframes-and-Markers)
 
 ## Limitations
 * Ironically, Scene Builder does not work well with multiple blender Scenes. Specifically, with the creation of the Outliner Collections 'Cameras' and 'Set'.
