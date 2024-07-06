@@ -1,6 +1,6 @@
 Alt+M will open a panel for the operator 'Move Keyframes and Markers' with different options.
 
-![](https://github.com/sagotoons/fuzzytools/blob/6c9f4a9580a60bf6a786ae782a817e08e96be878/images/MoveKeyframesAndMarkers.png)
+![](https://github.com/sagotoons/fuzzytools/blob/0c7bf3efc8375719634fe0894432dd3e3806d3b8/images/MoveKeyframesAndMarkers.png)
 
 Options:
 - Amount of frames to move
