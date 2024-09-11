@@ -22,7 +22,7 @@ Valid motion blur marker names:
 - `mblur_on`
 - `mblur_on 0.5` /  `mblur_on0.5` /  `mblur_on_0.5`
 
-Once a motion blur marker is added to the timeline, the operator 'Scene Animation' appears beside the 'Marker' label. Enabling it will update Motion Blur and Shutter during a frame change.
+Once a motion blur marker is added to the timeline, the operator 'Update Motion Blur' appears beside the 'Marker' label. Enabling it will update Motion Blur and Shutter during a frame change.
 
 ![](https://github.com/sagotoons/fuzzytools/blob/815e6c828da600ca1a8dbdbb45fa54d198c4e9ed/images/MotionBlur_SceneAnimation.png)
 
