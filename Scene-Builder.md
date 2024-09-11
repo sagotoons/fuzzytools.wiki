@@ -92,8 +92,17 @@ Newly built RimLight is automatically placed in the outliner collection 'Set' (w
 
 ## `Optimize EEVEE`
 Optimizes the following EEVEE settings in the Render Properties:
-
+### General
 * Render Engine EEVEE
+* Depth of Field:
+  * Max Size
+  * Jitter Camera ON
+* Curves Shape Type Strip
+* Color Management:
+  * View Transform Filmic
+  * Exposure
+  * Gamma
+### EEVEE Legacy
 * Ambient Occlusion ON
   * Distance
   * Factor
@@ -101,21 +110,15 @@ Optimizes the following EEVEE settings in the Render Properties:
 * Bloom ON
   * Threshold
   * Radius
-* Depth of Field:
-  * Max Size
-  * Jitter Camera ON
 * Screen Space Reflections:
   * Refraction ON
   * Half Res Trace OFF
   * Trace Precision
 * Motion Blur:
-  * Position Start on Frame _(other options might crash Blender with animated Motion Blur)_
+  * Position Start on Frame _(other options will crash Blender with animated Motion Blur)_
 * Shadows:
   * Cube Size
   * Cascade Size
   * Soft Shadows ON
-* Curves Shape Type Strip
-* Color Management:
-  * View Transform Filmic
-  * Exposure
-  * Gamma
+### EEVEE Next
+in progress
