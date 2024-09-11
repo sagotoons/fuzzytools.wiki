@@ -102,6 +102,11 @@ Optimizes the following EEVEE settings in the Render Properties:
   * View Transform Filmic
   * Exposure
   * Gamma
+* Viewport Shading:
+  * Scene World ON
+* Viewport Overlays:
+  * HDRI Preview ON
+
 ### EEVEE Legacy
 * Ambient Occlusion ON
   * Distance
@@ -120,5 +125,6 @@ Optimizes the following EEVEE settings in the Render Properties:
   * Cube Size
   * Cascade Size
   * Soft Shadows ON
+
 ### EEVEE Next
 in progress
