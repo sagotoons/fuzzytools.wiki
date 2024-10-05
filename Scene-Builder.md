@@ -69,6 +69,7 @@ Has the following optimized:
 * Light Strength
 * Light Angle
 * Contact Shadows ON
+* Shadow Jitter ON (EEVEE Next)
 
 ### Collection 'Set'
 Newly built Sun is automatically placed in the Outliner Collection 'Set' (will be created if it doesn't exist yet).
@@ -84,6 +85,7 @@ Has the following optimized:
 * Light Specular to 0.1
 * Light Angle
 * Contact Shadows ON
+* Shadow Jitter ON (EEVEE Next)
 
 ### Collection 'Set'
 Newly built RimLight is automatically placed in the outliner collection 'Set' (will be created if it doesn't exist yet).
@@ -127,4 +129,11 @@ Optimizes the following EEVEE settings in the Render Properties:
   * Soft Shadows ON
 
 ### EEVEE Next
-in progress
+* Viewport:
+  * Jittered Shadows ON
+* Shadows ON
+* Raytracing ON
+  * Resolution 1:1
+  * Max Roughness 0.5
+* Fast GI:
+  * Resolution 1:1
