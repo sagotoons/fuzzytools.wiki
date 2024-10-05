@@ -12,13 +12,7 @@ Appears once world shader 'Fuzzy World' is created with 'Sky' in Scene Builder. 
 * ![](https://github.com/sagotoons/fuzzytools/blob/4b1177c13c6167cfa30af7f1842739bf3debd5bd/images/ICON_EARTH.png) **World Icon** - Use global world coordinates for Linear Gradient. Default OFF. 
 * **Scale from Horizon** - Scale gradient from horizon. Makes the gradient shorter or longer.
 
-# HDRI
-Appears once world shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Affects the lighting on 3d objects.
-
-![HDRI](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_HDRI.png)
-
-* **Rotation** - Rotation of the HDRI environment texture.
-* **Strength** - Strength of the HDRI World shader.
+* **Transparent** - From Render Properties 'Film'. Makes world background transparent.
 
 # Floor Shadow 
 Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allows for adjusting the shadows (i.e. the transparency) on the floor. EEVEE only.
@@ -32,9 +26,16 @@ Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allo
 
 * **Value Fix** - Tweaks the final values of the floor.
 * **Floor Holdout** - Sets the non-shadow parts of the floor to transparent.
-* **Film Transparent** - From Render Properties. Makes world background transparent.
 
 <img src="https://github.com/sagotoons/fuzzytools/blob/affa93bc1957c1f1a1496f132c9cb43a07c44e6c/images/FloorHoldout_disabled.png" width="320">
 <img src="https://github.com/sagotoons/fuzzytools/blob/affa93bc1957c1f1a1496f132c9cb43a07c44e6c/images/FloorHoldout_enabled.png" width="320">
 
-_Both Floor Holdout and Film Transparent appear once world shader 'Fuzzy World' is created._
+_Floor Holdout will appear once world shader 'Fuzzy World' is created._
+
+# HDRI
+Appears once world shader 'Fuzzy World' is created with 'Sky' in Scene Builder. Affects the lighting on 3d objects.
+
+![HDRI](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/SceneBuilder_HDRI.png)
+
+* **Rotation** - Rotation of the HDRI environment texture.
+* **Strength** - Strength of the HDRI World shader.
