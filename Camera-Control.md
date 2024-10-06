@@ -49,7 +49,7 @@ Rename selected cameras as alphabetic variants of active camera. Requires at lea
 
 <img src="https://github.com/sagotoons/fuzzytools/blob/d6d4dc248561cbdbdcea73f95173f999a488a9a5/images/renameVariant_before.png" width="460"> <img src="https://github.com/sagotoons/fuzzytools/blob/d6d4dc248561cbdbdcea73f95173f999a488a9a5/images/renameVariant_after.png" width="460">
 
-_Note: only works with naming convention 'CAM.###'_
+_Note: works with various naming conventions, as long as the active camera doesn't end with 2 upper case letters._
 
 #### 4. `Eye Dropper Depth`
 Sample depth from the 3D view to set the Focus Distance.
