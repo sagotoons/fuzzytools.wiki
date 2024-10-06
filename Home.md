@@ -15,4 +15,4 @@ Fuzzy Tools has some focus on hair, but any project without hair can still heavi
 
 * The operator 'Optimize EEVEE' in Scene Builder sets the Depth of Field Max Size to 3 px to improve DoF treatment on Fuzzy floor shadows. This could create noise in renders with strong DoF. To remove noise, either increase Render Samples or increase Depth of Field Max Size, or a combination of both.
 
-* Fuzzy Tools is supported for blender 3.6 up to 4.2, but 'Fuzzy floor' created with Scene Builder in one blender version won't always work correctly in another blender version. This is due to the removal of Auto Smooth in blender 4.1, and the change to EEVEE Next in 4.2. In such cases, 'Fuzzy floor' just needs to be re-created.
+* Fuzzy Tools is supported for blender 3.6 up to 4.2, but 'Fuzzy floor' created with Scene Builder in one blender version won't always work correctly in another blender version. This is due to the removal of Auto Smooth in blender 4.1, and the change to EEVEE Next in 4.2. In such cases, 'Fuzzy floor' just needs to be recreated.
