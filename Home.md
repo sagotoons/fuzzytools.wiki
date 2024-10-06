@@ -13,6 +13,6 @@ Fuzzy Tools has some focus on hair, but any project without hair can still heavi
 ## Limitations
 * Ironically, Scene Builder does not work well with multiple blender Scenes. Specifically, with the creation of the Outliner Collections 'Cameras' and 'Set'.
 
-* The operator 'Optimize EEVEE' in Scene Builder sets the Depth of Field Max Size to 3 px to improve DoF treatment on Fuzzy floor shadows. This could create noise in renders with strong DoF. To remove noise, either increase Render Samples or increase Depth of Field Max Size, or a combination of both. 
+* The operator 'Optimize EEVEE' in Scene Builder sets the Depth of Field Max Size to 3 px to improve DoF treatment on Fuzzy floor shadows. This could create noise in renders with strong DoF. To remove noise, either increase Render Samples or increase Depth of Field Max Size, or a combination of both.
 
-* The operator 'Rename as Variant' in Camera Control only works with the naming convention 'CAM.###' (by adding 'A', 'B', 'C', etc), to match Blender's naming convention.
+* Fuzzy Tools is supported for blender 3.6 up to 4.2, but a scene created with Scene Builder in one blender version won't always work correctly in another blender version. Specifically, 'Fuzzy floor' and/or 'Fuzzy World' might need to be re-created.
