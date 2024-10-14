@@ -28,7 +28,7 @@ Appears once object 'Fuzzy floor' is created with 'Floor' in Scene Builder. Allo
 
 * **Value Fix** - Tweaks the final values of the floor.
 * **Floor Holdout** - Sets the non-shadow parts of the floor to transparent.
-* **Normal Edit** - Enable/disable floor modifier in viewport and render.
+* **Normal Edit** - Enable/disable the floor's Normal Edit modifier in viewport and render.
 
 <img src="https://github.com/sagotoons/fuzzytools/blob/affa93bc1957c1f1a1496f132c9cb43a07c44e6c/images/FloorHoldout_disabled.png" width="320">
 <img src="https://github.com/sagotoons/fuzzytools/blob/affa93bc1957c1f1a1496f132c9cb43a07c44e6c/images/FloorHoldout_enabled.png" width="320">
