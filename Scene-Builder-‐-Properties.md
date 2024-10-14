@@ -42,4 +42,4 @@ Appears once world shader 'Fuzzy World' is created with 'Sky' in Scene Builder. 
 
 * **Rotation** - Rotation of the HDRI environment texture.
 * **Strength** - Strength of the HDRI World shader.
-* **Clamp Glossy** - Clamps brightest parts of HDRI. _(in blender 4.2, this option clamps everything)_
+* **Clamp Glossy** - Clamps the glossy parts of the HDRI. If non-zero, values closer to 0 clamp more. _(in blender 4.2, this option clamps everything)_
