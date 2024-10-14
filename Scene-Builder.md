@@ -34,8 +34,8 @@ Newly built cameras are automatically placed in the outliner collection 'Cameras
 Adds a plane 'Fuzzy floor' to the scene. Deletes the default cube and replaces any existing 'Fuzzy floor'.
 
 Has the following optimized:
-* Shadow Only shader (EEVEE)
-* Shadow Catcher and minimal Ray Visibility (Cycles)
+* Shadow Only shader _(EEVEE)_
+* Shadow Catcher and minimal Ray Visibility _(Cycles)_
 * Disabled Selection
 * Normal Edit modifier - 'Normal Direction'
 * Viewport Display:
@@ -69,7 +69,7 @@ Has the following optimized:
 * Light Strength
 * Light Angle
 * Contact Shadows ON
-* Shadow Jitter ON (EEVEE Next)
+* Shadow Jitter ON _(EEVEE Next)_
 
 ### Collection 'Set'
 Newly built Sun is automatically placed in the Outliner Collection 'Set' (will be created if it doesn't exist yet).
@@ -85,7 +85,7 @@ Has the following optimized:
 * Light Specular to 0.1
 * Light Angle
 * Contact Shadows ON
-* Shadow Jitter ON (EEVEE Next)
+* Shadow Jitter ON _(EEVEE Next)_
 
 ### Collection 'Set'
 Newly built RimLight is automatically placed in the outliner collection 'Set' (will be created if it doesn't exist yet).
@@ -99,9 +99,9 @@ Optimizes the following EEVEE settings in the Render Properties:
 * Depth of Field:
   * Max Size
   * Jitter Camera ON
-* Curves Shape Type Strip
+* Curves Shape Type 'Strip'
 * Color Management:
-  * View Transform Filmic
+  * View Transform 'Filmic'
   * Exposure
   * Gamma
 * Viewport Shading:
@@ -122,7 +122,7 @@ Optimizes the following EEVEE settings in the Render Properties:
   * Half Res Trace OFF
   * Trace Precision
 * Motion Blur:
-  * Position Start on Frame _(other options will crash Blender with animated Motion Blur)_
+  * Position 'Start on Frame' _(other options will crash Blender with animated Motion Blur)_
 * Shadows:
   * Cube Size
   * Cascade Size
