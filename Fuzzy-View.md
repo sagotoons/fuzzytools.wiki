@@ -17,7 +17,7 @@ In the panel header:
 
 ![Hair](https://github.com/sagotoons/fuzzytools/blob/45f0cf757dafa66c3896d5f83b57bf4bc6d46ba2/images/FuzzyViewport_Hair.png)
 
-* Curves Shape Type (EEVEE only)
+* Curves Shape Type _(EEVEE only)_
 * Hair Visibility - Show All/Hide All
 
 ## Viewport Display
